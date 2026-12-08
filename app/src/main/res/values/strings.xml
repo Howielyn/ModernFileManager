@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Modern File Manager</string>
+    <string name="refresh">Refresh</string>
+    <string name="choose_folder">Choose shared folder</string>
+    <string name="internal_storage">App internal files</string>
+    <string name="empty_directory">This directory is empty.</string>
+    <string name="folder_details">Folder - %1$s</string>
+    <string name="file_details">%1$s - %2$s</string>
+    <string name="size_bytes">%1$d B</string>
+    <string name="size_kilobytes">%1$.1f KB</string>
+    <string name="size_megabytes">%1$.1f MB</string>
+</resources>
